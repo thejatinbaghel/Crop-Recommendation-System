@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2d6a4f;
+  --color-secondary: #40916c;
+  --color-accent: #d8f3dc;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background-color: #f0fdf4; /* A light green background */
+  color: #1f2937; /* Tailwind gray-800 */
+}
